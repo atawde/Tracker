@@ -1,0 +1,89 @@
+2025-07-23 15:39:45,101 - INFO - Started webscraping on 2025-07-23 15:39:45.101280
+2025-07-23 15:39:47,914 - INFO - Completed webscraping on 2025-07-23 15:39:45.101280
+2025-07-23 15:40:24,513 - INFO - Started webscraping on 2025-07-23 15:40:24.513304
+2025-07-23 15:40:24,525 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000028A669C7A10>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2025-07-23 15:43:18,749 - INFO - Started webscraping on 2025-07-23 15:43:18.749814
+2025-07-23 15:43:18,755 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000022B6E443A10>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2025-07-23 18:53:27,546 - INFO - Started webscraping
+2025-07-23 18:53:29,511 - INFO - Completed webscraping
+2025-07-23 18:55:17,754 - INFO - Started webscraping
+2025-07-23 18:55:19,983 - INFO - Completed webscraping
+2025-07-23 18:55:37,214 - INFO - Started webscraping
+2025-07-23 18:55:39,024 - INFO - Completed webscraping
+2025-07-23 18:56:35,387 - INFO - Started webscraping
+2025-07-23 18:56:37,123 - INFO - Completed webscraping
+2025-07-23 22:38:09,592 - INFO - Started webscraping
+2025-07-23 22:38:12,208 - INFO - Completed webscraping
+2025-07-24 21:19:32,460 - INFO - Started webscraping
+2025-07-24 21:19:35,198 - INFO - Completed webscraping
+2025-07-25 12:55:58,573 - INFO - Started webscraping
+2025-07-25 12:56:00,870 - INFO - Completed webscraping
+2025-07-27 14:06:14,400 - INFO - Started webscraping
+2025-07-27 14:06:14,406 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000248571174D0>: Failed to resolve 'www.moneycontrol.com' ([Errno 11001] getaddrinfo failed)"))
+2025-07-28 11:59:01,118 - INFO - Started webscraping
+2025-07-28 12:47:40,348 - INFO - Started webscraping
+2025-07-29 11:30:15,671 - INFO - Started webscraping
+2025-07-29 13:03:26,938 - INFO - Started webscraping
+2025-07-29 13:03:28,761 - INFO - Completed webscraping
+2025-07-30 11:30:02,853 - INFO - Started webscraping
+2025-07-30 11:30:04,952 - INFO - Completed webscraping
+2025-07-31 11:48:05,337 - INFO - Started webscraping
+2025-07-31 11:48:07,323 - INFO - Completed webscraping
+2025-08-01 12:45:37,239 - INFO - Started webscraping
+2025-08-01 12:45:39,307 - INFO - Completed webscraping
+2025-08-02 11:30:02,731 - INFO - Started webscraping
+2025-08-02 11:30:05,080 - INFO - Completed webscraping
+2025-08-04 14:16:00,706 - INFO - Started webscraping
+2025-08-04 14:16:03,065 - INFO - Completed webscraping
+2025-08-04 14:16:28,204 - INFO - Started webscraping
+2025-08-04 14:16:29,493 - INFO - Completed webscraping
+2025-08-05 12:14:44,385 - INFO - Started webscraping
+2025-08-05 12:14:46,010 - INFO - Completed webscraping
+2025-08-06 12:26:26,439 - INFO - Started webscraping
+2025-08-06 12:26:28,983 - INFO - Completed webscraping
+2025-08-07 11:30:38,718 - INFO - Started webscraping
+2025-08-07 11:30:40,571 - INFO - Completed webscraping
+2025-08-08 11:30:02,511 - INFO - Started webscraping
+2025-08-08 11:30:05,317 - INFO - Completed webscraping
+2025-08-09 12:46:46,299 - INFO - Started webscraping
+2025-08-10 16:37:50,536 - INFO - Started webscraping
+2025-08-10 16:37:50,543 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B8DDB434D0>: Failed to resolve 'www.moneycontrol.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-11 11:36:58,550 - INFO - Started webscraping
+2025-08-11 11:37:00,872 - INFO - Completed webscraping
+2025-08-12 11:30:03,467 - INFO - Started webscraping
+2025-08-12 11:30:06,036 - INFO - Completed webscraping
+2025-08-13 12:14:25,589 - INFO - Started webscraping
+2025-08-13 12:14:27,371 - INFO - Completed webscraping
+2025-08-14 11:43:59,546 - INFO - Started webscraping
+2025-08-14 11:44:02,109 - INFO - Completed webscraping
+2025-08-15 11:30:02,284 - INFO - Started webscraping
+2025-08-15 11:30:04,028 - INFO - Completed webscraping
+2025-08-16 11:30:02,105 - INFO - Started webscraping
+2025-08-16 11:30:04,075 - INFO - Completed webscraping
+2025-08-17 11:30:02,675 - INFO - Started webscraping
+2025-08-17 11:30:04,678 - INFO - Completed webscraping
+2025-08-18 11:30:02,824 - INFO - Started webscraping
+2025-08-18 11:30:05,148 - INFO - Completed webscraping
+2025-08-21 11:36:58,809 - INFO - Started webscraping
+2025-08-21 11:37:01,618 - INFO - Completed webscraping
+2025-08-21 11:39:26,935 - INFO - Started webscraping
+2025-08-21 11:39:30,068 - INFO - Completed webscraping
+2025-08-22 11:30:03,480 - INFO - Started webscraping
+2025-08-23 11:58:08,517 - INFO - Started webscraping
+2025-08-23 11:58:11,758 - INFO - Completed webscraping
+2025-08-24 11:32:26,369 - INFO - Started webscraping
+2025-08-24 11:32:26,378 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268653C34D0>: Failed to resolve 'www.moneycontrol.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-25 11:30:03,090 - INFO - Started webscraping
+2025-08-25 11:30:05,047 - INFO - Completed webscraping
+2025-08-26 11:31:36,845 - INFO - Started webscraping
+2025-08-26 11:31:36,855 - ERROR - HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000286343A34D0>: Failed to resolve 'www.moneycontrol.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-26 11:53:56,580 - INFO - Started webscraping
+2025-08-26 11:53:59,038 - INFO - Completed webscraping
+2025-08-27 11:30:52,582 - INFO - Started webscraping
+2025-08-27 11:30:54,363 - INFO - Completed webscraping
+2025-08-28 10:50:59,518 - INFO - Started webscraping
+2025-08-28 10:51:01,668 - INFO - Completed webscraping
+2025-08-29 11:30:03,186 - INFO - Started webscraping
+2025-08-29 11:30:04,967 - INFO - Completed webscraping
+2025-08-30 16:24:00,512 - INFO - Started webscraping
+2025-08-30 16:24:04,219 - INFO - Completed webscraping
